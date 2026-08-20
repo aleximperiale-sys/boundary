@@ -1,0 +1,16 @@
+agent:
+  developer_name: Risky_Agent
+  agent_type: AgentforceServiceAgent
+  subagents:
+    service:
+      actions:
+        update_contact:
+          description: Update a customer contact
+          target: apex://RiskyAction
+        preview_update:
+          description: Preview a customer contact update
+          target: apex://PreviewUpdate
+      reasoning:
+        actions:
+          update_contact: {}
+          preview_update: {}
